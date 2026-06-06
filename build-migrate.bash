@@ -3,7 +3,7 @@ set -euo pipefail
 
 version="${1:-dev}"     # pass version as first arg, default "dev"
 outdir=release-migrate
-app="$(basename "$(pwd)")"   # binary name based on current directory
+app="$(basename "$(pwd)")-migrate-executable"   # binary name based on current directory
 targets=(
   "linux amd64"
   "linux arm64"
