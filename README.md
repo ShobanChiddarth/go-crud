@@ -22,7 +22,7 @@ Basic JSON CRUD API in Golang using Gin and GORM. App created by following [this
 
 (assuming database is already set up)
 
-1. Download binary for your OS from releases page
+1. Download binary for your OS from [releases page](https://github.com/ShobanChiddarth/go-crud/releases)
 2. Give it executable permissions (if in Linux, `chmod +x`)
 3. Set environment variables like [sample.env](./sample.env)
 4. Run it
