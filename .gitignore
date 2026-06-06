@@ -7,6 +7,8 @@
 !sample.env
 release/*
 !release/.gitkeep
+release-migrate/*
+!release-migrate/.gitkeep
 
 ### Go ###
 # If you prefer the allow list template instead of the deny list, see community template:
