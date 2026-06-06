@@ -2,7 +2,7 @@
 set -euo pipefail
 
 version="${1:-dev}"     # pass version as first arg, default "dev"
-outdir=releases
+outdir=release
 app="$(basename "$(pwd)")"   # binary name based on current directory
 targets=(
   "linux amd64"
